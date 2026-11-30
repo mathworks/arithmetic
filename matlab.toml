@@ -34,8 +34,7 @@ provider.email = ""
 provider.organization = "MathWorks"
 display-name = "Arithmetic Toolbox"
 summary = "An example MATLAB® toolbox to showcase how toolboxes are constructed"
-output-file-name = "Arithmetic Toolbox.mltbx"
-output-folder = "/"
+output-folder = "release"
 preview-image-file = "images/toolboxPackaging.jpg"
 app-gallery-files = [
     "toolbox/apps/arithmetic.mlapp",
@@ -45,3 +44,5 @@ supported-platforms = [
     "linux",
     "macos",
 ]
+lastAccessed = "1796024875351"
+output-file-name = "ArithmeticToolbox.mltbx"
